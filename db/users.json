@@ -1,0 +1,19 @@
+[
+    {
+        "id": 1,
+        "username": "imoaml"
+    },
+    {
+        "id": 2,
+        "username": "moaml"
+    },
+    {
+        "id": 3,
+        "username": "maml"
+    },
+    {
+        "id": 4,
+        "username": "ronaldo",
+        "age": 12
+    }
+]
